@@ -13,6 +13,11 @@ def update_version(metadata_file: str, new_version: str, kicad_version: str = "8
     # Remove all existing versions and add new one
     metadata["versions"] = [{"version": new_version, "status": status, "kicad_version": kicad_version}]
 
+    # Point the package at the repository that built it (forks publish their own releases)
+    repository = os.environ.get("GITHUB_REPOSITORY")
+    if repository:
+        metadata.setdefault("resources", {})["homepage"] = f"https://github.com/{repository}"
+
     with open(metadata_file, "w", encoding="utf-8") as f:
         json.dump(metadata, f, indent=4)
 

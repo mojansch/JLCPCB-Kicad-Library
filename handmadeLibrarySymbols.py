@@ -3,9 +3,19 @@ import os
 import pandas as pd
 import re
 
+from feed import escape_sexpr
+
+# Refuse to archive more than this share of a hand-made library in one run.
+# A partial upstream feed must never empty the libraries again (2026-09-21).
+MAX_ARCHIVE_FRACTION = float(os.environ.get("JLC_MAX_ARCHIVE_FRACTION", "0.25"))
+
+
+class LibraryShrinkError(RuntimeError):
+    pass
+
 
 def generate_property(property, value):
-    str = f"""\t\t(property "{property}" "{value}"\n\t\t\t(at 0 0 0)\n\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size 1.27 1.27)\n\t\t\t\t)\n\t\t\t\t(hide yes)\n\t\t\t)\n\t\t)\n"""
+    str = f"""\t\t(property "{escape_sexpr(property)}" "{escape_sexpr(value)}"\n\t\t\t(at 0 0 0)\n\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size 1.27 1.27)\n\t\t\t\t)\n\t\t\t\t(hide yes)\n\t\t\t)\n\t\t)\n"""
     return str
 
 
@@ -27,10 +37,10 @@ def update_component_inplace(lcsc, libraryName, properties):
                 if "datasheet" in properties or "description" in properties:
                     while ("(symbol" not in lines[i - line_offset]) and (line_offset < 30):
                         if '(property "Datasheet"' in lines[i - line_offset] and "datasheet" in properties:
-                            lines[i - line_offset] = f'		(property "Datasheet" "{properties["datasheet"]}"\n'
+                            lines[i - line_offset] = f'		(property "Datasheet" "{escape_sexpr(properties["datasheet"])}"\n'
                             properties_found["datasheet"] = True
                         elif '(property "Description"' in lines[i - line_offset] and "description" in properties:
-                            lines[i - line_offset] = f'		(property "Description" "{properties["description"]}"\n'
+                            lines[i - line_offset] = f'		(property "Description" "{escape_sexpr(properties["description"])}"\n'
                             properties_found["description"] = True
                         line_offset += 1
 
@@ -42,7 +52,7 @@ def update_component_inplace(lcsc, libraryName, properties):
                 for prop, found in properties_found.items():
                     if f'(property "{prop.title()}"' in line:
                         if not found and prop != "datasheet" and prop != "description":
-                            lines[i] = f'\t\t(property "{prop.title()}" "{properties[prop]}"\n'
+                            lines[i] = f'\t\t(property "{escape_sexpr(prop.title())}" "{escape_sexpr(properties[prop])}"\n'
                             properties_found[prop] = True
 
             elif "(symbol" in line:
@@ -96,11 +106,28 @@ def create_archived_symbol_file(symbol_start_line, symbol_end_line, lines, lcsc)
     print(f"Archived symbol as: {archived_filename}")
 
 
-def update_library_stock_inplace(libraryName):
-    df = pd.read_csv("jlcpcb-components-basic-preferred.csv")
+def library_lcsc_numbers(libraryName):
+    """All LCSC numbers (as int) used by the symbols of a library."""
+    filename = os.path.join("symbols", f"JLCPCB-{libraryName}.kicad_sym")
+    with open(filename, "r", encoding="utf-8") as file:
+        return [int(n) for n in re.findall(r'\(property "LCSC" "C(\d+)"', file.read())]
+
+
+def update_library_stock_inplace(libraryName, df=None):
+    if df is None:
+        df = pd.read_csv("jlcpcb-components-basic-preferred.csv")
     filename = os.path.join("symbols", f"JLCPCB-{libraryName}.kicad_sym")
     with open(filename, "r", encoding="utf-8") as file:
         lines = file.readlines()
+
+    available = set(int(n) for n in df["lcsc"])
+    in_library = library_lcsc_numbers(libraryName)
+    missing = [lcsc for lcsc in in_library if lcsc not in available]
+    if len(in_library) >= 8 and len(missing) > MAX_ARCHIVE_FRACTION * len(in_library):
+        raise LibraryShrinkError(
+            f"{libraryName}: {len(missing)} of {len(in_library)} symbols are missing from the feed; "
+            f"refusing to archive them (limit {MAX_ARCHIVE_FRACTION:.0%}, set JLC_MAX_ARCHIVE_FRACTION to override)"
+        )
 
     no_stock = False
     lcsc = 0
@@ -122,8 +149,7 @@ def update_library_stock_inplace(libraryName):
             numbers = [int(num) for num in re.findall("\\d+", line)]
             lcsc = numbers[0]
 
-            rows = df[df["lcsc"] == lcsc]
-            if len(rows) == 0:
+            if lcsc not in available:
                 no_stock = True
                 print(f"Error: No Stock found for https://jlcpcb.com/partdetail/C{lcsc}")
 

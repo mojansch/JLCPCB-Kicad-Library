@@ -1,4 +1,21 @@
 # librarySymbols.py
+from feed import escape_sexpr
+
+# Package names from the feed that do not match a footprint file name 1:1.
+FOOTPRINT_ALIASES = {
+    "SMA(DO-214AC)": "SMA",
+    "SMB(DO-214AA)": "SMB",
+    "DO-214AA(SMB)": "SMB",  # issue #49
+    "SMA_DO-214AC": "SMA",
+    "DO-214AB(SMC)": "SMC",
+    "SOT-23-3": "SOT-23",
+    "SOT-89-3L": "SOT-89",  # issue #49
+}
+# "<Ref>_<package>" names without a PCM_JLCPCB footprint, mapped to a full "Lib:Footprint" id.
+FOOTPRINT_REFERENCE_ALIASES = {
+    # No JLCPCB footprint for P600 (e.g. 5KP6.5CA C5125145), use the KiCad stock one
+    "D_P600": "Diode_THT:D_P600_R-6_P12.70mm_Horizontal",
+}
 
 
 def generate_header(name, hide_pin_numbers=True):
@@ -28,7 +45,7 @@ def generate_property(key, value, at, size=1.27, hide=True, autoplace=True, just
     else:
         justify_str = ""
 
-    return f'\n\t\t(property "{key}" "{value}"\n\t\t\t(at {at}){autoplace_str}\n\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size {size} {size})\n\t\t\t\t){hide_str}{justify_str}\n\t\t\t)\n\t\t)'
+    return f'\n\t\t(property "{escape_sexpr(key)}" "{escape_sexpr(value)}"\n\t\t\t(at {at}){autoplace_str}\n\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size {size} {size})\n\t\t\t\t){hide_str}{justify_str}\n\t\t\t)\n\t\t)'
 
 
 def generate_rectangle(
@@ -173,12 +190,7 @@ def generate_kicad_symbol(
         print(f"Error: Unknown autoLibrarySymbol mode for https://jlcpcb.com/partdetail/C{lcsc}  ({mode})")
     lcsc = f"C{lcsc}"
 
-    if footprint == "SMA(DO-214AC)":
-        footprint = "SMA"
-    if footprint == "SMB(DO-214AA)":
-        footprint = "SMB"
-    if footprint == "SOT-23-3":
-        footprint = "SOT-23"
+    footprint = FOOTPRINT_ALIASES.get(footprint, footprint)
 
     if name in names_lookup:
         if name + ",(2)" not in names_lookup:
@@ -196,7 +208,8 @@ def generate_kicad_symbol(
 
     names_lookup.append(name)
 
-    footprint = f"PCM_JLCPCB:{ref_designator}_{footprint}"
+    footprint = f"{ref_designator}_{footprint}"
+    footprint = FOOTPRINT_REFERENCE_ALIASES.get(footprint, f"PCM_JLCPCB:{footprint}")
     if mode == "Transistors":
         symbol = generate_header(name, False)
     else:

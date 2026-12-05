@@ -1,42 +1,171 @@
 name: Update Library
 
-on: 
-  # push:
-  #   branches:
-  #     - main
-  schedule:  # run 25 mins after jlcpcb-parts-database
-    - cron: "00 6 * * *"
-  workflow_dispatch:  # allow for manually trigger workflow
+on:
+  schedule:
+    # The parts feed (CDFER/jlcpcb-parts-database) is rebuilt at about 05:50 UTC.
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Commit the result and publish a release (main branch only)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - "*.py"
+      - "requirements.txt"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/update-library.yml"
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-library-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  update-library-from-database:
-    runs-on: ubuntu-latest
-
-    permissions:
-      # Give the default GITHUB_TOKEN write permission to commit and push the
-      # added or changed files to the repository.
-      contents: write
-
+  build:
+    name: Generate library
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.version.outputs.version }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
         with:
-          ref: ${{ github.head_ref }}
+          python-version: "3.13"
+          cache: pip
 
-      - uses: actions/setup-python@v5
+      - run: pip install -r requirements.txt jsonschema
+
+      - name: Unit tests
+        run: python -m unittest -v tests.test_feed tests.test_pcm_repository
+
+      - name: Version
+        id: version
+        run: echo "version=$(date -u +%Y.%m.%d)" >> "$GITHUB_OUTPUT"
+
+      - name: Generate symbols and package
+        env:
+          JLC_VERSION: ${{ steps.version.outputs.version }}
+        run: python libraryCreatorScript.py
+
+      - name: Check generated library
+        run: python -m unittest -v tests.test_library
+
+      - name: Update KiCad package repository (pcm/)
+        run: >-
+          python pcmRepository.py
+          --zip "JLCPCB-KiCad-Library-${{ steps.version.outputs.version }}.zip"
+          --version "${{ steps.version.outputs.version }}"
+          --branch main
+
+      - name: Collect changes
+        run: |
+          git add -A
+          git diff --cached --binary -M > library-changes.patch
+          git diff --cached --stat -M | tail -n 1
+
+      - uses: actions/upload-artifact@v7
         with:
-          python-version: '3.13'
-          cache: 'pip' # caching pip dependencies
-      - run: pip install -r requirements.txt
-      - run: python libraryCreatorScript.py
+          name: library
+          retention-days: 14
+          path: |
+            JLCPCB-KiCad-Library-*.zip
+            library-changes.patch
+            scripts/kicad_validate.py
 
-      # Commit all changed files back to the repository
-      - uses: stefanzweifel/git-auto-commit-action@v5
-
-      - name: Get current date
-        run: echo "CURRENT_DATE=$(date +'%Y.%m.%d')" >> $GITHUB_ENV
-
-      - uses: softprops/action-gh-release@v2
+  kicad-stable:
+    name: ${{ matrix.name }}
+    needs: build
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: KiCad 9.0
+            image: kicad/kicad:9.0
+          - name: KiCad 10.0
+            image: kicad/kicad:10.0
+    container:
+      image: ${{ matrix.image }}
+      options: --user root
+    steps:
+      - uses: actions/download-artifact@v8
         with:
-          name: ${{ env.CURRENT_DATE }}
-          tag_name: ${{ env.CURRENT_DATE }}
-          files: JLCPCB-KiCad-Library-${{ env.CURRENT_DATE }}.zip
+          name: library
+
+      - name: Load symbols, footprints and 3D models
+        run: python3 scripts/kicad_validate.py --kicad-cli kicad-cli "JLCPCB-KiCad-Library-${{ needs.build.outputs.version }}.zip"
+
+  kicad-nightly:
+    name: KiCad nightly (11.0 development)
+    needs: build
+    runs-on: ubuntu-24.04
+    # Nightlies break now and then; a failure here is reported but does not block the release.
+    continue-on-error: true
+    container:
+      image: fedora:45
+    steps:
+      - name: Install KiCad nightly (@kicad/kicad COPR)
+        run: |
+          dnf -y install dnf5-plugins python3
+          dnf -y copr enable @kicad/kicad
+          dnf -y install --setopt=install_weak_deps=False kicad-nightly
+          kicad-cli-nightly version
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: library
+
+      - name: Load symbols, footprints and 3D models
+        run: python3 scripts/kicad_validate.py --kicad-cli kicad-cli-nightly "JLCPCB-KiCad-Library-${{ needs.build.outputs.version }}.zip"
+
+  publish:
+    name: Commit and release
+    needs: [build, kicad-stable, kicad-nightly]
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ needs.build.outputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: library
+          path: ${{ runner.temp }}/library
+
+      - name: Commit
+        run: |
+          git apply --index "$RUNNER_TEMP/library/library-changes.patch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update library $VERSION"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: Release
+        run: |
+          zip="$RUNNER_TEMP/library/JLCPCB-KiCad-Library-$VERSION.zip"
+          if gh release view "$VERSION" > /dev/null 2>&1; then
+            # Second run on the same day: replace the asset (pcm/packages.json has its new hash)
+            gh release upload "$VERSION" "$zip" --clobber
+          else
+            gh release create "$VERSION" "$zip" --title "$VERSION" --target "$(git rev-parse HEAD)" --notes \
+              "Automatic update from the JLCPCB basic/preferred parts feed. Checked with KiCad 9.0, 10.0 and nightly.
+
+          Install or update through KiCad's Plugin and Content Manager by adding this repository:
+          \`https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/pcm/repository.json\`"
+          fi

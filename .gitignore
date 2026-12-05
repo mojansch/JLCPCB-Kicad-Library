@@ -42,3 +42,8 @@ __pycache__
 
 # Library Zip bundles
 *.zip
+
+# Generator temporary files
+*.part
+.tmp-*
+library-changes.patch

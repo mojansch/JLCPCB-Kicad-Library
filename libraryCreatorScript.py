@@ -1,45 +1,83 @@
-import requests
 import os
-import json
 import re
 import shutil
+import sys
+import tempfile
+from datetime import datetime
+from datetime import timezone
+
 import pandas as pd
+import requests
+
 from autoLibrarySymbols import *  # librarySymbols.py
 from handmadeLibrarySymbols import *  # handmadeLibrarySymbols.py
 from packageTools import *  # packageTools.py
-from datetime import datetime
-from datetime import timezone
+from feed import (
+    FEED_BASE_URL,
+    FEED_FILENAME,
+    parse_base_price,
+    row_attributes,
+    row_description,
+    text,
+    to_int,
+    validate_feed,
+)
+
+# Libraries that are regenerated from scratch from the feed on every run.
+AUTO_LIBRARIES = ["Resistors", "Capacitors", "Diodes", "Transistors", "Inductors", "Variable-Resistors"]
+# Hand-drawn libraries: only the properties (stock, price, ...) of existing symbols are updated.
+HANDMADE_LIBRARIES = [
+    "Analog",
+    "Connectors_Buttons",
+    "Crystals",
+    "Diode-Packages",
+    "ICs",
+    "Interface",
+    "Memory",
+    "MCUs",
+    "Optocouplers",
+    "Power",
+    "Transformers",
+    "Transistor-Packages",
+]
+# Refuse to write an auto library that lost more than this share of its symbols.
+MAX_SHRINK_FRACTION = float(os.environ.get("JLC_MAX_SHRINK_FRACTION", "0.25"))
+
+warnings = []
+
+
+def warn(message):
+    print(f"Warning: {message}")
+    warnings.append(message)
+
+
+def atomic_write_text(path, content):
+    directory = os.path.dirname(path) or "."
+    handle, temporary = tempfile.mkstemp(prefix=".tmp-", dir=directory)
+    try:
+        with os.fdopen(handle, "w", encoding="utf-8", newline="") as f:
+            f.write(content)
+        os.replace(temporary, path)
+    except BaseException:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
+        raise
 
 
 def download_file(url, filename):
     """
-    Downloads a file from the specified URL and saves it to the given filename.
-    If the file already exists, it will be deleted before downloading the new file.
-
-    :param url: The base URL of the file to download.
-    :param filename: The local filename to save the downloaded file.
+    Download ``url/filename`` to ``filename``. The file is only replaced once the
+    download completed; any failure aborts the run.
     """
-    try:
-        # Check if the file already exists and delete it if it does
-        if os.path.exists(filename):
-            os.remove(filename)
-            print(f"Deleted existing file: {filename}")
-
-        # Construct the full URL for the file
-        full_url = f"{url}/{filename}"
-
-        # Send a GET request to download the file
-        response = requests.get(full_url, stream=True)
-        response.raise_for_status()  # Raise an exception for bad status codes
-
-        # Write the content to a file in binary mode
-        with open(filename, "wb") as f:
-            for chunk in response.iter_content(chunk_size=None):
-                f.write(chunk)
-
-        print(f"Downloaded {full_url} to {filename}")
-    except requests.RequestException as e:
-        print(f"Download failed for {full_url}: {e}")
+    full_url = f"{url}/{filename}"
+    response = requests.get(full_url, stream=True, timeout=120)
+    response.raise_for_status()
+    temporary = f"{filename}.part"
+    with open(temporary, "wb") as f:
+        for chunk in response.iter_content(chunk_size=None):
+            f.write(chunk)
+    os.replace(temporary, filename)
+    print(f"Downloaded {full_url} to {filename}")
 
 
 def extract_capacitor_value(description, lcsc_id):
@@ -217,7 +255,7 @@ def extract_transistor_type(description, pins, footprint, lcsc_id):
     return None
 
 
-def extract_LED_value(description, lcsc_):
+def extract_LED_value(description, lcsc):
     if lcsc == 2985996:
         return "Red", "LED"
     elif lcsc == 34499:
@@ -351,14 +389,22 @@ def extract_capacitor_voltage(description, lcsc):
         return None
 
 
-def get_basic_or_prefered_type(df, index):
-    if df.loc[index, "basic"] > 0:
+def get_basic_or_prefered_type(row):
+    if to_int(row.get("basic")) > 0:
         return "Basic Component"
-    elif df.loc[index, "preferred"] > 0:
+    elif to_int(row.get("preferred")) > 0:
         return "Preferred Component"
     else:
         print("extended component found")
         return "Extended Component"
+
+
+def count_symbols(lib_name):
+    filename = os.path.join("symbols", f"JLCPCB-{lib_name}.kicad_sym")
+    if not os.path.exists(filename):
+        return 0
+    with open(filename, "r", encoding="utf-8") as f:
+        return sum(1 for line in f if line.startswith('\t(symbol "'))
 
 
 def generate_kicad_symbol_libs(symbols):
@@ -373,10 +419,7 @@ def generate_kicad_symbol_libs(symbols):
 
         lib_content = lib_content.replace("℃", "°C")
 
-        library_filename = os.path.join("symbols", f"JLCPCB-{lib_name}.kicad_sym")
-
-        with open(library_filename, "w", encoding="utf-8") as f:  # TODO switch with OS.join
-            f.write(lib_content)
+        atomic_write_text(os.path.join("symbols", f"JLCPCB-{lib_name}.kicad_sym"), lib_content)
 
 
 def check_models():
@@ -428,13 +471,15 @@ def check_models():
                             pre_move_file_path = os.path.join(archived_models_folder_path, f"{model}.step")
                             shutil.move(pre_move_file_path, post_move_file_path)
                             archived_model_names.remove(model)
+                            model_names.append(model)
+                            model_names_used.append(model)
                             print(f"Un-archived needed model: {model}")
                         else:
-                            print(f"Missing 3D Model for Footprint: {footprint_name} ({model_path})")
+                            warn(f"Missing 3D model for footprint {footprint_name} ({model_path})")
                     else:
                         model_names_used.append(model)
                 else:
-                    print(f"Incorrect Model path for Footprint: {footprint_name} ({model_path})")
+                    warn(f"Incorrect model path for footprint {footprint_name} ({model_path})")
             elif footprint_name not in exempt_footprints:
                 print(f"Empty Model Field for Footprint: {footprint_name}")
 
@@ -450,6 +495,8 @@ def check_footprints():
     symbols_folder_path = "symbols"
     footprints_folder_path = os.path.join("footprints", "JLCPCB.pretty")
     archived_footprints_folder_path = os.path.join("Archived-Symbols-Footprints", "JLCPCB-Kicad-Footprints")
+    # Footprints from KiCad's own libraries, which every installation has.
+    stock_libraries = {"Diode_THT"}
 
     archived_footprint_names = [
         os.path.splitext(filename)[0]
@@ -463,49 +510,42 @@ def check_footprints():
     ]
     footprint_names_used = []
 
-    for symbol_lib_filename in os.listdir(symbols_folder_path):
-        footprint_file_path = os.path.join(symbols_folder_path, symbol_lib_filename)
+    for symbol_lib_filename in sorted(os.listdir(symbols_folder_path)):
+        symbol_lib_path = os.path.join(symbols_folder_path, symbol_lib_filename)
 
-        if os.path.isfile(footprint_file_path) and symbol_lib_filename.endswith(".kicad_sym"):
-            with open(footprint_file_path, "r", encoding="utf-8") as file:
-                symbol_name = None
-                footprint_name = None
+        if not (os.path.isfile(symbol_lib_path) and symbol_lib_filename.endswith(".kicad_sym")):
+            continue
+        with open(symbol_lib_path, "r", encoding="utf-8") as file:
+            symbol_name = None
 
-                for line in file:
-                    # Search for symbol name
-                    match = re.search(r'\(symbol "([^"]+)"', line)
-                    if match:
-                        symbol_name = match.group(1)
-                        footprint_name = None
+            for line in file:
+                match = re.search(r'\(symbol "([^"]+)"', line)
+                if match:
+                    symbol_name = match.group(1)
 
-                    # Search for footprint
-                    match = re.search(r'\(property "Footprint" "([^"]+)"', line)
-                    if match:
-                        footprint_name = match.group(1)
-                        footprint_lib_match = re.search(r'PCM_JLCPCB:([^"]+)', footprint_name)
-                        if footprint_lib_match:
-                            footprint_name = footprint_lib_match.group(1)
-                            if footprint_name not in footprint_names:
-                                if footprint_name in archived_footprint_names:
-                                    post_move_file_path = os.path.join(
-                                        footprints_folder_path, f"{footprint_name}.kicad_mod"
-                                    )
-                                    pre_move_file_path = os.path.join(
-                                        archived_footprints_folder_path, f"{footprint_name}.kicad_mod"
-                                    )
-                                    shutil.move(pre_move_file_path, post_move_file_path)
-                                    archived_footprint_names.remove(footprint_name)
-                                    print(f"Un-archived needed footprint: {footprint_name}")
-                                else:
-                                    print(
-                                        f"Missing Footprint For Symbol: {symbol_name} -> {footprint_name} ({footprint_file_path})"
-                                    )
-                            else:
-                                footprint_names_used.append(footprint_name)
-                        else:
-                            print(
-                                f"Incorrect Symbol Footprint Library For Symbol: {symbol_name} -> {footprint_name} ({footprint_file_path})"
-                            )
+                match = re.search(r'\(property "Footprint" "([^"]+)"', line)
+                if not match:
+                    continue
+                footprint_name = match.group(1)
+                library, _, name = footprint_name.partition(":")
+                if library in stock_libraries:
+                    continue
+                if library != "PCM_JLCPCB":
+                    warn(f"Symbol {symbol_name} uses footprint {footprint_name} from another library ({symbol_lib_path})")
+                    continue
+                if name in footprint_names:
+                    footprint_names_used.append(name)
+                elif name in archived_footprint_names:
+                    shutil.move(
+                        os.path.join(archived_footprints_folder_path, f"{name}.kicad_mod"),
+                        os.path.join(footprints_folder_path, f"{name}.kicad_mod"),
+                    )
+                    archived_footprint_names.remove(name)
+                    footprint_names.append(name)
+                    footprint_names_used.append(name)
+                    print(f"Un-archived needed footprint: {name}")
+                else:
+                    warn(f"Missing footprint for symbol {symbol_name} -> {name} ({symbol_lib_path})")
 
     for footprint in footprint_names:
         if footprint not in footprint_names_used:
@@ -515,86 +555,88 @@ def check_footprints():
             print(f"Archived unused footprint: {footprint}")
 
 
-# Download the latest basic/preferred csv file
-download_file("https://cdfer.github.io/jlcpcb-parts-database", "jlcpcb-components-basic-preferred.csv")
-
-df = pd.read_csv("jlcpcb-components-basic-preferred.csv")
-
-footprints_dir = "3dmodels/JLCPCB.3dshapes"
-footprints_lookup = {os.path.splitext(file)[0] for file in os.listdir(footprints_dir)}
-
-symbols = {
-    "Resistors": [],
-    "Capacitors": [],
-    "Diodes": [],
-    "Transistors": [],
-    "Inductors": [],
-    "Variable-Resistors": [],
-}
-smt_joint_cost = 0.0017
-hand_solder_joint_cost = 0.0173
-
-componentList = []
-names_lookup = []
-
-for index in range(0, len(df)):
-    # lcsc,category_id,category,subcategory,mfr,package,joints,manufacturer,basic,preferred,description,datasheet,stock,last_on_stock,price,extra,Assembly Process,Min Order Qty,Attrition Qty
-    lcsc = int(df.loc[index, "lcsc"])
-    category = f'{df.loc[index,"category"]},{df.loc[index,"subcategory"]}'
-    manufacturer = str(df.loc[index, "manufacturer"])
-    manufacturerPartID = df.loc[index, "mfr"]
-    footprint_name = str(df.loc[index, "package"])
-    footprint_name = footprint_name.replace(
-        "插件", "Plugin"
-    )  # Some through-hole parts use the prefix Plugin or the chinese equivalent
-    description = str(df.loc[index, "description"])
-    description = description.replace("  ", " ")  # Gets rid of double spaces
-    joints = int(df.loc[index, "joints"])
-    stock = int(df.loc[index, "stock"])
-    assembly_process = df.loc[index, "Assembly Process"]
-    min_order_qty = int(df.loc[index, "Min Order Qty"])
-    attrition_qty = int(df.loc[index, "Attrition Qty"])
-    units = 1
-    secondary_mode = ""
-    subcategory = str(df.loc[index, "subcategory"])
-
-    if assembly_process == "THT":
-        assembly_process = "Hand-Soldered"
-        joint_cost = hand_solder_joint_cost
+def load_feed():
+    """Download (or read ``JLC_FEED_FILE``) and sanity check the parts feed."""
+    local_feed = os.environ.get("JLC_FEED_FILE")
+    if local_feed:
+        print(f"Using local feed {local_feed}")
+        df = pd.read_csv(local_feed)
     else:
-        joint_cost = smt_joint_cost
+        download_file(FEED_BASE_URL, FEED_FILENAME)
+        df = pd.read_csv(FEED_FILENAME)
 
-    try:
-        price_json = json.loads(df.loc[index, "price"])
-        if price_json and len(price_json) > 0 and "price" in price_json[0]:
-            base_price = float(price_json[0]["price"])
-            # Calculate the total price considering joints and joint cost
-            price = base_price + (joints * joint_cost)
-            price = round(price, 3)
-            price_str = f"{price:.3f}USD"
+    problems = validate_feed(df)
+    if problems:
+        for problem in problems:
+            print(f"Error: {problem}")
+        sys.exit("The parts feed looks broken, refusing to rebuild the libraries from it.")
+    return df
 
-        else:
-            price_str = f""
-            print(f"Error: Price is missing or invalid for https://jlcpcb.com/partdetail/C{lcsc} ({price_json})")
-    except (json.JSONDecodeError, ValueError, KeyError, TypeError):
-        price_str = f""
-        print(f"Error: Price cannot be parsed https://jlcpcb.com/partdetail/C{lcsc}")
 
-    if price > 3.0 or footprint_name == "0201" or lcsc == 882967 or stock < min_order_qty:
-        df.drop(index=index, inplace=True)
-    else:
-        component_class = get_basic_or_prefered_type(df, index)
+def build_symbols(df, footprints_lookup):
+    smt_joint_cost = 0.0017
+    hand_solder_joint_cost = 0.0173
+
+    # Which hand-made library holds which LCSC part. Used to update those symbols in place,
+    # independent of how JLCPCB names the categories this week.
+    handmade_index = {}
+    for lib_name in HANDMADE_LIBRARIES:
+        for number in library_lcsc_numbers(lib_name):
+            handmade_index.setdefault(number, lib_name)
+
+    symbols = {lib_name: [] for lib_name in AUTO_LIBRARIES}
+    names_lookup = []
+    leftover = []
+
+    for row in df.to_dict("records"):
+        lcsc = to_int(row.get("lcsc"))
+        category_name = text(row.get("category"))
+        subcategory = text(row.get("subcategory"))
+        category = f"{category_name},{subcategory}"
+        manufacturer = text(row.get("manufacturer"))
+        manufacturerPartID = text(row.get("mfr"))
+        # Some through-hole parts use the prefix Plugin or the chinese equivalent
+        footprint_name = text(row.get("package")).replace("插件", "Plugin")
+        attributes = row_attributes(row)
+        description = row_description(row, attributes)
+        joints = to_int(row.get("joints"))
+        stock = to_int(row.get("stock"))
+        assembly_process = text(row.get("Assembly Process")) or text(row.get("assembly_process"), "SMT")
+        min_order_qty = to_int(row.get("Min Order Qty"))
+        attrition_qty = to_int(row.get("Attrition Qty"))
+        datasheet = text(row.get("datasheet"))
+        units = 1
+        secondary_mode = ""
         keywords = ""
         value = None
+        lib_name = None
 
-        datasheet = df.loc[index, "datasheet"]
+        if not category_name:
+            warn(f"No category for https://jlcpcb.com/partdetail/C{lcsc} ({manufacturerPartID}), skipped")
+            leftover.append(row)
+            continue
 
-        try:
-            extra_json = json.loads(df.loc[index, "extra"])
-            attributes = extra_json["attributes"]
-            attributes = {key: value for key, value in attributes.items() if value != "-"}
-        except:
-            attributes = {}
+        if assembly_process == "THT":
+            assembly_process = "Hand-Soldered"
+            joint_cost = hand_solder_joint_cost
+        else:
+            joint_cost = smt_joint_cost
+
+        base_price = parse_base_price(row.get("price"))
+        if base_price is None:
+            price = None
+            price_str = ""
+            print(f"Error: Price cannot be parsed https://jlcpcb.com/partdetail/C{lcsc}")
+        else:
+            # Calculate the total price considering joints and joint cost
+            price = round(base_price + (joints * joint_cost), 3)
+            price_str = f"{price:.3f}USD"
+
+        if (price is not None and price > 3.0) or footprint_name == "0201" or lcsc == 882967 or stock < min_order_qty:
+            leftover.append(row)
+            continue
+
+        component_class = get_basic_or_prefered_type(row)
 
         component_properties = {
             "price": price_str,
@@ -609,16 +651,15 @@ for index in range(0, len(df)):
             "manufacturer": manufacturer,
             "part": manufacturerPartID,
         }
-
         component_properties = {**component_properties, **attributes}
 
-        if df.loc[index, "category"] == "Resistors" and lcsc != 2909989:
+        if category_name == "Resistors" and lcsc != 2909989:
             value = extract_resistance_value(description, lcsc)
             if "x4" in footprint_name:
                 units = 4
             lib_name = "Resistors"
 
-        elif df.loc[index, "category"] == "Capacitors":
+        elif category_name == "Capacitors":
             value = extract_capacitor_value(description, lcsc)
             lib_name = "Capacitors"
             if lcsc == 360353:
@@ -629,19 +670,13 @@ for index in range(0, len(df)):
                 if capacitor_voltage != None:
                     attributes = {"Voltage Rated": capacitor_voltage}
 
-        elif df.loc[index, "category"] == "Diodes" or ("TVS" in subcategory) or ("ESD" in subcategory):
+        elif category_name == "Diodes" or ("TVS" in subcategory) or ("ESD" in subcategory):
             value = extract_diode_type(description, joints, lcsc)
             secondary_mode = value
             lib_name = "Diodes"
-            if value == None:
-                if update_component_inplace(lcsc, "Diode-Packages", component_properties) == True:
-                    df.drop(index=index, inplace=True)
 
         elif subcategory == "Light Emitting Diodes (LED)" or "LED" in description:
-            if lcsc == 2895565 or lcsc == 2835341:
-                if update_component_inplace(lcsc, "Diode-Packages", component_properties) == True:
-                    df.drop(index=index, inplace=True)
-            else:
+            if lcsc != 2895565 and lcsc != 2835341:
                 value, secondary_mode = extract_LED_value(description, lcsc)
                 lib_name = "Diodes"
 
@@ -649,9 +684,9 @@ for index in range(0, len(df)):
             subcategory == "MOSFETs"
             or (subcategory == "Bipolar Transistors - BJT")
             or (subcategory == "Bipolar (BJT)")
-            or (df.loc[index, "category"] == "Triode/MOS Tube/Transistor")
-            or (df.loc[index, "category"] == "Transistors")
-            or (df.loc[index, "category"] == "Transistors/Thyristors")
+            or (category_name == "Triode/MOS Tube/Transistor")
+            or (category_name == "Transistors")
+            or (category_name == "Transistors/Thyristors")
         ):
             if footprint_name == "SOT-23-3L" or footprint_name == "SOT-23-3":
                 footprint_name = "SOT-23"
@@ -661,17 +696,10 @@ for index in range(0, len(df)):
             value = extract_transistor_type(description, joints, footprint_name, lcsc)
             secondary_mode = value
             lib_name = "Transistors"
-            if value == None:
-                if update_component_inplace(lcsc, "Transistor-Packages", component_properties) == True:
-                    df.drop(index=index, inplace=True)
 
         elif subcategory == "Inductors (SMD)" or (subcategory == "Ferrite Beads") or (subcategory == "Power Inductors"):
             value, secondary_mode = extract_inductor_type_value(description, joints, lcsc)
             lib_name = "Inductors"
-
-        elif subcategory == "Crystals" or subcategory == "Oscillators":
-            if update_component_inplace(lcsc, "Crystals", component_properties) == True:
-                df.drop(index=index, inplace=True)
 
         elif (
             subcategory == "NTC Thermistors"
@@ -684,88 +712,7 @@ for index in range(0, len(df)):
             if lcsc == 210465:
                 footprint_name = "Plugin,P=5mm"
 
-        elif (
-            df.loc[index, "category"] == "Embedded Processors & Controllers"
-            or df.loc[index, "category"] == "Single Chip Microcomputer/Microcontroller"
-            or df.loc[index, "category"] == "IoT/Communication Modules"
-        ):
-            del component_properties["datasheet"]
-            del component_properties["description"]
-            if update_component_inplace(lcsc, "MCUs", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            df.loc[index, "category"] == "Connectors"
-            or (df.loc[index, "category"] == "Key/Switch")
-            or (df.loc[index, "category"] == "Switches")
-            or (lcsc == 2909989)
-        ):
-            if update_component_inplace(lcsc, "Connectors_Buttons", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            df.loc[index, "category"] == "Power Management"
-            or (df.loc[index, "category"] == "Power Management ICs")
-            or (lcsc == 394180)
-        ):
-            if update_component_inplace(lcsc, "Power", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            df.loc[index, "category"] == "Amplifiers"
-            or (df.loc[index, "category"] == "Operational Amplifier/Comparator")
-            or subcategory == "Analog Switches / Multiplexers"
-            or subcategory == "Digital Potentiometers"
-        ):
-            if update_component_inplace(lcsc, "Analog", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif df.loc[index, "category"] == "Memory":
-            if update_component_inplace(lcsc, "Memory", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            df.loc[index, "category"] == "Communication Interface Chip"
-            or (df.loc[index, "category"] == "Communication Interface Chip/UART/485/232")
-            or (df.loc[index, "category"] == "Interface ICs")
-            or (df.loc[index, "category"] == "Signal Isolation Devices")
-            or df.loc[index, "category"] == "Nixie Tube Driver/LED Driver"
-            or (subcategory == "LCD Drivers")
-        ):
-            if update_component_inplace(lcsc, "Interface", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            subcategory == "Current Transformers"
-            or (subcategory == "Common Mode Filters")
-            or (subcategory == "Color Ring Inductors / Through Hole Inductors")
-        ):
-            if update_component_inplace(lcsc, "Transformers", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            df.loc[index, "category"] == "Optocoupler"
-            or df.loc[index, "category"] == "Optoisolators"
-            or (subcategory == "Optocouplers")
-            or (subcategory == "Optocouplers - Phototransistor Output")
-            or (subcategory == "Reflective Optical Interrupters")
-        ):
-            if update_component_inplace(lcsc, "Optocouplers", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        elif (
-            df.loc[index, "category"] == "Logic ICs"
-            or (subcategory == "Real-time Clocks (RTC)")
-            or (subcategory == "Timers / Clock Oscillators")
-            or (subcategory == "Real-Time Clocks(RTC)")
-            or (subcategory == "Clock Buffers/Drivers/Distributions")
-            or (subcategory == "Hall Sensor")
-        ):
-            if update_component_inplace(lcsc, "ICs", component_properties) == True:
-                df.drop(index=index, inplace=True)
-
-        if value != None:
-            df.drop(index=index, inplace=True)
+        if value is not None and lib_name is not None:
             symbol = generate_kicad_symbol(
                 lib_name,
                 secondary_mode,
@@ -790,29 +737,82 @@ for index in range(0, len(df)):
                 names_lookup,
             )
             symbols[lib_name].append(symbol)
+            continue
 
-df.to_csv("leftover.csv", index=False)
+        handmade_lib = handmade_index.get(lcsc)
+        if handmade_lib is not None:
+            if handmade_lib == "MCUs":
+                del component_properties["datasheet"]
+                del component_properties["description"]
+            if update_component_inplace(lcsc, handmade_lib, component_properties):
+                continue
+        leftover.append(row)
 
-generate_kicad_symbol_libs(symbols)
+    return symbols, leftover
 
-update_library_stock_inplace("Analog")
-update_library_stock_inplace("Connectors_Buttons")
-update_library_stock_inplace("Crystals")
-update_library_stock_inplace("Diode-Packages")
-update_library_stock_inplace("ICs")
-update_library_stock_inplace("Interface")
-update_library_stock_inplace("Memory")
-update_library_stock_inplace("MCUs")
-update_library_stock_inplace("Optocouplers")
-update_library_stock_inplace("Power")
-update_library_stock_inplace("Transformers")
-update_library_stock_inplace("Transistor-Packages")
 
-check_footprints()
-check_models()
+def check_library_sizes(symbols):
+    """Abort instead of overwriting a library with far fewer symbols than it has now."""
+    problems = []
+    for lib_name, symbol_list in symbols.items():
+        before = count_symbols(lib_name)
+        after = len(symbol_list)
+        print(f"{lib_name}: {before} -> {after} symbols")
+        if before >= 10 and after < (1 - MAX_SHRINK_FRACTION) * before:
+            problems.append(f"{lib_name} would shrink from {before} to {after} symbols")
+    if problems:
+        for problem in problems:
+            print(f"Error: {problem}")
+        sys.exit(
+            "Refusing to write libraries that lost more than "
+            f"{MAX_SHRINK_FRACTION:.0%} of their symbols (set JLC_MAX_SHRINK_FRACTION to override)."
+        )
 
-files_and_dirs = ["3dmodels", "footprints", "resources", "symbols", "metadata.json"]
-current_date = datetime.now(timezone.utc).strftime("%Y.%m.%d")
 
-update_version("metadata.json", current_date)
-create_zip_archive(f"JLCPCB-KiCad-Library-{current_date}.zip", files_and_dirs)
+def write_summary():
+    summary_file = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not summary_file:
+        return
+    with open(summary_file, "a", encoding="utf-8") as f:
+        f.write("## Library update\n\n")
+        for lib_name in AUTO_LIBRARIES + HANDMADE_LIBRARIES:
+            f.write(f"- {lib_name}: {count_symbols(lib_name)} symbols\n")
+        if warnings:
+            f.write(f"\n### {len(warnings)} warnings\n\n")
+            for message in warnings:
+                f.write(f"- {message}\n")
+
+
+def main():
+    df = load_feed()
+
+    footprints_dir = os.path.join("3dmodels", "JLCPCB.3dshapes")
+    footprints_lookup = {os.path.splitext(file)[0] for file in os.listdir(footprints_dir)}
+
+    symbols, leftover = build_symbols(df, footprints_lookup)
+    pd.DataFrame(leftover, columns=df.columns).to_csv("leftover.csv", index=False)
+
+    check_library_sizes(symbols)
+    generate_kicad_symbol_libs(symbols)
+
+    try:
+        for lib_name in HANDMADE_LIBRARIES:
+            update_library_stock_inplace(lib_name, df)
+    except LibraryShrinkError as e:
+        sys.exit(f"Error: {e}")
+
+    check_footprints()
+    check_models()
+
+    files_and_dirs = ["3dmodels", "footprints", "resources", "symbols", "metadata.json"]
+    current_date = os.environ.get("JLC_VERSION") or datetime.now(timezone.utc).strftime("%Y.%m.%d")
+
+    update_version("metadata.json", current_date)
+    create_zip_archive(f"JLCPCB-KiCad-Library-{current_date}.zip", files_and_dirs)
+
+    write_summary()
+    print(f"Done: version {current_date}, {len(warnings)} warnings")
+
+
+if __name__ == "__main__":
+    main()
