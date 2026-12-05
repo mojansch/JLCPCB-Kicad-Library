@@ -32,7 +32,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810151812_Analog-Devices-ADUM1201ARZ-RL7_C9669.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709506126995456"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -60,7 +60,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "24286"
+		(property "Stock" "43622"
 			(at 0 0 0)
 			(effects
 				(font
@@ -69,7 +69,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "1.790USD"
+		(property "Price" "2.380USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -114,7 +114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,Digital Isolators"
+		(property "Category" "Signal Isolation Devices,Digital Isolators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -133,6 +133,105 @@
 			)
 		)
 		(property "Part" "ADUM1201ARZ-RL7"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply(Vccb)" "2.7V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply(Vcca)" "2.7V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay(Tpd)" "50ns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+105°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Reverse Channels" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Forward Channels" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Isolation Voltage(Vrms)" "2500"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Bidirectional signal isolation, Multi-voltage domain interface, Power-on reset"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Data Rate(Max)" "1Mbps"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Cmti(Kv/Us)" "25kV/us"
 			(at 0 0 0)
 			(effects
 				(font
@@ -338,7 +437,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-SN65HVD230DR_C12084.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/sn65hvd230.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -348,7 +447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-40°C~+85°C 17mA 1Mbps 370uA 3V~3.6V CAN Transceiver SOIC-8 CAN Transceivers ROHS"
+		(property "Description" "-40°C~+85°C 1 17mA 1Mbps 370uA 3V~3.6V CAN Transceiver Low-power mode、Wake-up function、ESD protection、Thermal shutdown protection、Bus fault protection、Hot-swap protection SOIC-8 CAN Transceivers ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -366,7 +465,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "47847"
+		(property "Stock" "200046"
 			(at 0 0 0)
 			(effects
 				(font
@@ -375,7 +474,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.600USD"
+		(property "Price" "0.587USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -420,7 +519,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,CAN ICs"
+		(property "Category" "Interface,CAN Transceivers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -465,7 +564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Type" "Transceiver"
+		(property "Type" "CAN Transceiver"
 			(at 0 0 0)
 			(effects
 				(font
@@ -475,6 +574,51 @@
 			)
 		)
 		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3V~3.6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Supply Current" "370uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Low-power mode, Wake-up function, ESD protection, Thermal shutdown protection, Bus fault protection, Hot-swap protection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Supply" "17mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -708,7 +852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "77788"
+		(property "Stock" "229035"
 			(at 0 0 0)
 			(effects
 				(font
@@ -717,7 +861,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "1.037USD"
+		(property "Price" "0.866USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -762,7 +906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Communication Interface Chip/UART/485/232,CAN ICs"
+		(property "Category" "Interface,CAN Transceivers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -771,7 +915,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "NXP Semicon"
+		(property "Manufacturer" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -807,7 +951,43 @@
 				(hide yes)
 			)
 		)
-		(property "Type" "Transceiver"
+		(property "Type" "CAN Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.75V~5.25V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "TXD dominant timeout, ESD protection, Thermal shutdown protection, Bus fault protection, Short-Circuit Protection, Silent mode, Integrated level shifting"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Data Rate" "1Mbps"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Supply" "50mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1015,7 +1195,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301135_Analog-Devices-Inc--Maxim-Integrated-MAX232ESE-T_C26860.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709454390120448"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1043,7 +1223,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "12709"
+		(property "Stock" "12645"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1052,7 +1232,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "1.279USD"
+		(property "Price" "1.502USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1097,7 +1277,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,RS232 ICs"
+		(property "Category" "Interface,RS232 ICs"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1106,7 +1286,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Maxim Integrated"
+		(property "Manufacturer" "Analog Devices Inc Maxim Integrated"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1161,6 +1341,69 @@
 			)
 		)
 		(property "Types" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charge Pump" "Yes"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.5V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Supply Current" "5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Receivers" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Drivers" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Low-power mode"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1510,7 +1753,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408280932_MaxLinear-SP3232EEY-L-TR_C13482.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709444353015808"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1538,7 +1781,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "161895"
+		(property "Stock" "133034"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1547,7 +1790,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.294USD"
+		(property "Price" "0.359USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1592,7 +1835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,RS232 ICs"
+		(property "Category" "Interface,RS232 ICs"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1656,6 +1899,60 @@
 			)
 		)
 		(property "Types" "transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charge Pump" "Yes"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Receivers" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Drivers" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Esd Protect" "±15kV"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2005,7 +2302,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809151932_Texas-Instruments-SN75176BDR_C7063.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/sn75176b"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2033,7 +2330,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "39950"
+		(property "Stock" "155060"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2042,7 +2339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.106USD"
+		(property "Price" "0.217USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2087,7 +2384,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,RS-485/RS-422 ICs"
+		(property "Category" "Interface,RS-485 / RS-422 ICs"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2142,6 +2439,60 @@
 			)
 		)
 		(property "Types" "transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.75V~5.25V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Receivers" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Drivers" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Enable shutdown, Overcurrent Protection, Thermal shutdown protection, Tx/Rx enable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Data Rate" "10Mbps"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2347,7 +2698,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_MaxLinear-SP3485EN-L-TR_C8963.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709476519542784"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2375,7 +2726,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "172770"
+		(property "Stock" "301905"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2384,7 +2735,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.283USD"
+		(property "Price" "0.282USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2429,7 +2780,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,RS-485/RS-422 ICs"
+		(property "Category" "Interface,RS-485 / RS-422 ICs"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2493,6 +2844,78 @@
 			)
 		)
 		(property "Types" "transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3.3V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Supply Current" "2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Receivers" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Nodes" "32"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Drivers" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Enable shutdown, Overcurrent Protection, Tx/Rx enable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Communication Mode" "Half-Duplex"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2698,7 +3121,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_MaxLinear-SP485EEN-L-TR_C6855.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709487195668480"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2726,7 +3149,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "185477"
+		(property "Stock" "272878"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2735,7 +3158,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.230USD"
+		(property "Price" "0.324USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2780,7 +3203,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,RS-485/RS-422 ICs"
+		(property "Category" "Interface,RS-485 / RS-422 ICs"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2844,6 +3267,78 @@
 			)
 		)
 		(property "Types" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.75V~5.25V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Transceiver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Supply Current" "900uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Receivers" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Drivers" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Enable shutdown, Tx/Rx enable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Esd Protect" "±15kV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Communication Mode" "Half-Duplex"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3049,7 +3544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_SKYWORKS-SILICON-LABS-CP2102-GMR_C6568.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709402792067072"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3077,7 +3572,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "39108"
+		(property "Stock" "30751"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3086,7 +3581,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "2.088USD"
+		(property "Price" "2.339USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3131,7 +3626,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,USB ICs"
+		(property "Category" "Interface,USB Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3140,7 +3635,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "SILICON LABS"
+		(property "Manufacturer" "SKYWORKS SILICON LABS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3185,7 +3680,52 @@
 				(hide yes)
 			)
 		)
-		(property "Data Rate" "12Mbps"
+		(property "Data Rate" "1Mbps"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3V~3.6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Usb Protocol" "USB 2.0"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Supply Current" "80uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Supply" "20mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3771,7 +4311,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2404031725_Holtek-Semicon-HT1621B_C7532.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709589740584960"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3799,7 +4339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "19488"
+		(property "Stock" "20379"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3808,7 +4348,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.622USD"
+		(property "Price" "0.737USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3853,7 +4393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Display Modules / LED Drivers / Display Drivers,LCD Drivers"
+		(property "Category" "LED Drivers,LCD Drivers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3880,7 +4420,7 @@
 				(hide yes)
 			)
 		)
-		(property "Interface" "3线串行接口"
+		(property "Interface" "3-Wire Serial Interface"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3907,7 +4447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Bias" "1/2, 1/3"
+		(property "Bias" "1/3,1/2"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3916,7 +4456,7 @@
 				(hide yes)
 			)
 		)
-		(property "Duty Cycle" "1/2, 1/3, 1/4"
+		(property "Duty Cycle" "1/4,1/3,1/2"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3935,6 +4475,51 @@
 			)
 		)
 		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2.4V~5.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency" "256kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Display Configurations(Bit)" "32x4 bit"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Display Configurations(Segment)" "32 Segment"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Supply" "60uA"
 			(at 0 0 0)
 			(effects
 				(font

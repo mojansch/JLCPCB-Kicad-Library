@@ -1,0 +1,22 @@
+{
+    "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#/definitions/Repository",
+    "name": "JLCPCB KiCad Library (mojansch)",
+    "maintainer": {
+        "name": "mojansch",
+        "contact": {
+            "github": "https://github.com/mojansch"
+        }
+    },
+    "packages": {
+        "url": "https://raw.githubusercontent.com/mojansch/JLCPCB-Kicad-Library/main/pcm/packages.json",
+        "sha256": "9f91a440f562707d76ceac1b59f7872fee6dcd9535d0992bbb23bfd4091941bd",
+        "update_timestamp": 1796473205,
+        "update_time_utc": "2026-12-05 12:20:05"
+    },
+    "resources": {
+        "url": "https://raw.githubusercontent.com/mojansch/JLCPCB-Kicad-Library/main/pcm/resources.zip",
+        "sha256": "2597b539f680e76e2ce15093dbe30c01ca1364f4f7e17fb102bd7552f46bc650",
+        "update_timestamp": 1796473205,
+        "update_time_utc": "2026-12-05 12:20:05"
+    }
+}

@@ -32,7 +32,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811021622_TOPPOWER-Nanjing-Extension-Microelectronics-TP4057-42-SOT26-R_C12044.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709797887115264"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -60,7 +60,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "49608"
+		(property "Stock" "37182"
 			(at 0 0 0)
 			(effects
 				(font
@@ -114,7 +114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Battery Management ICs"
+		(property "Category" "Power Management (PMIC),Battery Management"
 			(at 0 0 0)
 			(effects
 				(font
@@ -123,7 +123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TOPPOWER(Nanjing Extension Microelectronics)"
+		(property "Manufacturer" "TOPPOWER Nanjing Extension Microelectronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -133,6 +133,105 @@
 			)
 		)
 		(property "Part" "TP4057-42-SOT26-R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4V~9V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type Of Battery" "Lithium Battery"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "The Chip Type" "Charging IC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supply Current (Iq)" "40uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Cells" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Constant current charging, Constant voltage charging, Trickle charging, Automatic recharge, Charge termination, Programmable charging current, Soft-start, Under-voltage lockout"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charging Saturation Voltage" "4.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charge Current - Max" "500mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Battery Temperature Detection" "Not supported"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "0V Battery Charge" "Not supported"
 			(at 0 0 0)
 			(effects
 				(font
@@ -304,7 +403,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809261814_TOPPOWER-Nanjing-Extension-Microelectronics-TP4054-42-SOT25R_C32574.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709807518859264"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -332,7 +431,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "46059"
+		(property "Stock" "35661"
 			(at 0 0 0)
 			(effects
 				(font
@@ -341,7 +440,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.158USD"
+		(property "Price" "0.141USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -386,7 +485,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Battery Management ICs"
+		(property "Category" "Power Management (PMIC),Battery Management"
 			(at 0 0 0)
 			(effects
 				(font
@@ -395,7 +494,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TOPPOWER(Nanjing Extension Microelectronics)"
+		(property "Manufacturer" "TOPPOWER Nanjing Extension Microelectronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -405,6 +504,105 @@
 			)
 		)
 		(property "Part" "TP4054-42-SOT25R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4V~9V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type Of Battery" "Lithium Battery"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "The Chip Type" "Charging IC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supply Current (Iq)" "45uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Cells" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Constant current charging, Constant voltage charging, Trickle charging, Automatic recharge, Charge termination, Programmable charging current, Soft-start, Under-voltage lockout"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charging Saturation Voltage" "4.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charge Current - Max" "450mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Battery Temperature Detection" "Not supported"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "0V Battery Charge" "Not supported"
 			(at 0 0 0)
 			(effects
 				(font
@@ -556,7 +754,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809261820_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588879072461508608"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -584,7 +782,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "131182"
+		(property "Stock" "64777"
 			(at 0 0 0)
 			(effects
 				(font
@@ -593,7 +791,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.186USD"
+		(property "Price" "0.201USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -638,7 +836,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Battery Management ICs"
+		(property "Category" "Power Management (PMIC),Battery Management"
 			(at 0 0 0)
 			(effects
 				(font
@@ -647,7 +845,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TOPPOWER(Nanjing Extension Microelectronics)"
+		(property "Manufacturer" "TOPPOWER Nanjing Extension Microelectronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -657,6 +855,96 @@
 			)
 		)
 		(property "Part" "TP4056-42-ESOP8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4V~8V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type Of Battery" "Lithium Battery"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "The Chip Type" "Charging IC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supply Current (Iq)" "2uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Cells" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Constant current charging, Constant voltage charging, Trickle charging, Automatic recharge, Charge termination, Programmable charging current, Soft-start, Under-voltage lockout"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charging Saturation Voltage" "4.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Charge Current - Max" "1A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Battery Temperature Detection" "Support"
 			(at 0 0 0)
 			(effects
 				(font
@@ -882,7 +1170,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1808272040_Texas-Instruments-TPS54331DR_C9865.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/tps54331"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -910,7 +1198,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "76180"
+		(property "Stock" "348405"
 			(at 0 0 0)
 			(effects
 				(font
@@ -919,7 +1207,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.357USD"
+		(property "Price" "0.347USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -964,7 +1252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),DC-DC Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1009,7 +1297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Output Voltage" "0.8V~25V"
+		(property "Output Voltage" "800mV~25V"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1018,7 +1306,7 @@
 				(hide yes)
 			)
 		)
-		(property "Topology" "Step-down"
+		(property "Topology" "Buck"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1100,6 +1388,51 @@
 			)
 		)
 		(property "Output Current" "3A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3.5V~28V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Synchronous Rectifier" "No"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "110uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency - Switching" "570kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Overcurrent Protection, Light load efficient mode, Adjustable soft-start, Cycle-by-cycle current limiting, External compensation"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1307,7 +1640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XLSEMI-XL1509-ADJE1_C74192.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707870186618880"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1335,7 +1668,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "119641"
+		(property "Stock" "161360"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -1344,7 +1677,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.272USD"
+		(property "Price" "0.285USD"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -1389,7 +1722,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),DC-DC Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1434,7 +1767,7 @@
 				(hide yes)
 			)
 		)
-		(property "Topology" "Step-down"
+		(property "Topology" "Buck"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1479,7 +1812,70 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+125°C"
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.5V~40V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Synchronous Rectifier" "No"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Voltage" "1.23V~37V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Type" "Adjustable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency - Switching" "127kHz~173kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Overcurrent Protection"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1685,7 +2081,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XLSEMI-XL1509-5-0E1_C61063.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708537456410624"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1713,7 +2109,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "370079"
+		(property "Stock" "481694"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1722,7 +2118,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.232USD"
+		(property "Price" "0.260USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1767,7 +2163,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),DC-DC Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1821,7 +2217,7 @@
 				(hide yes)
 			)
 		)
-		(property "Topology" "Step-down"
+		(property "Topology" "Buck"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1894,6 +2290,51 @@
 			)
 		)
 		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.5V~40V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Synchronous Rectifier" "No"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency - Switching" "150kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Overcurrent Protection"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2101,7 +2542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806140314_Texas-Instruments-LM2576SX-5-0-NOPB_C34465.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/lm2576"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2129,7 +2570,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "1988"
+		(property "Stock" "3792"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2138,7 +2579,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "1.490USD"
+		(property "Price" "2.816USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2183,7 +2624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),DC-DC Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2237,7 +2678,7 @@
 				(hide yes)
 			)
 		)
-		(property "Topology" "Step-down"
+		(property "Topology" "Buck"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2282,7 +2723,7 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+125°C"
+		(property "Operating Temperature" "-40°C~+125°C@(TJ)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2319,6 +2760,51 @@
 			)
 		)
 		(property "Output Current" "3A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4V~40V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Synchronous Rectifier" "No"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency - Switching" "52kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Overcurrent Protection, Cycle-by-cycle current limiting"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2490,7 +2976,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-LM2596SX-5-0-NOPB_C10002.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/lm2596"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2518,7 +3004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "10733"
+		(property "Stock" "52533"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2527,7 +3013,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "1.330USD"
+		(property "Price" "1.135USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2572,7 +3058,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),DC-DC Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2626,7 +3112,7 @@
 				(hide yes)
 			)
 		)
-		(property "Topology" "Step-down"
+		(property "Topology" "Buck"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2671,7 +3157,7 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+125°C"
+		(property "Operating Temperature" "-40°C~+125°C@(TJ)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2708,6 +3194,51 @@
 			)
 		)
 		(property "Output Current" "3A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.5V~40V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Synchronous Rectifier" "No"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency - Switching" "150kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Overcurrent Protection"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2879,7 +3410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Texas-Instruments-TPS5430DDAR_C9864.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/tps5430.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2907,7 +3438,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "103366"
+		(property "Stock" "284077"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2916,7 +3447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.932USD"
+		(property "Price" "0.609USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2961,7 +3492,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),DC-DC Converters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3015,7 +3546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Topology" "Step-down"
+		(property "Topology" "Buck"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3088,6 +3619,51 @@
 			)
 		)
 		(property "Output Current" "3A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "5.5V~36V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Synchronous Rectifier" "No"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "4.4mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Frequency - Switching" "500kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Overcurrent Protection, Cycle-by-cycle current limiting, Hiccup current limiting"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3313,7 +3889,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811051712_RENESAS-ICL7660AIBAZA-T_C7881.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708583834861568"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3341,7 +3917,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "24302"
+		(property "Stock" "24520"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3350,7 +3926,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.901USD"
+		(property "Price" "0.917USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3395,7 +3971,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,DC-DC Converters"
+		(property "Category" "Power Management (PMIC),Charge Pumps"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3404,7 +3980,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Intersil(Renesas Electronics)"
+		(property "Manufacturer" "RENESAS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3449,7 +4025,7 @@
 				(hide yes)
 			)
 		)
-		(property "Switching Frequency" "3kHz"
+		(property "Switching Frequency" "8kHz"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3476,7 +4052,70 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+85°C@(TA)"
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "100uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Voltage" "-12V~-1.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Resistance" "97Ω"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Voltage" "1.5V~12V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "Inverted"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Cascade support, Charge pump / inverting topology switching, Adaptive switching frequency"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Energy Efficiency" "98%"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3684,7 +4323,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2312191111_Holtek-Semicon-HT7533-1_C14289.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707787284303872"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3712,7 +4351,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "269877"
+		(property "Stock" "125058"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3721,7 +4360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.112USD"
+		(property "Price" "0.163USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3766,7 +4405,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3848,6 +4487,51 @@
 			)
 		)
 		(property "Output Polarity" "Positive electrode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Standby Current" "2.5uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "25mV@(1mA)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "30V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C@(Ta)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3965,7 +4649,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Torex-Semicon-XC6206P332MR-G_C5446.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707861620228096"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3993,7 +4677,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "623957"
+		(property "Stock" "405951"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4002,7 +4686,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.103USD"
+		(property "Price" "0.149USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4047,7 +4731,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4138,6 +4822,51 @@
 			)
 		)
 		(property "Feature" "Low ESR;Overcurrent Protection(OCP)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Standby Current" "1uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C@(Ta)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Over Current Protection, Short Circuit Protection"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4255,7 +4984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121508_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8550724073479806976"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -4265,7 +4994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-40°C~+125°C 0.003%Vout 1 1.1V@(800mA) 15V 1A 3.3V 5mA 72dB@(120Hz) Fixed Over Current Protection、Thermal Shutdown Positive SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+		(property "Description" "-40°C~+125°C 0.003%Vout 1 1.1V@(800mA) 15V 1A 3.3V 5mA 72dB@(120Hz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown Positive SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4283,7 +5012,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "949581"
+		(property "Stock" "1139974"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4337,7 +5066,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4428,6 +5157,69 @@
 			)
 		)
 		(property "Feature" "Overcurrent Protection(OCP);Thermal Protection(TSD)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Standby Current" "5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "1.1V@(800mA)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "15V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Noise" "0.003%Vout"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Over Current Protection, Short Circuit Protection, Thermal shutdown"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4563,7 +5355,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UTC-Unisonic-Tech-78L05G-AB3-R_C71136.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707879546408960"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -4591,7 +5383,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "83709"
+		(property "Stock" "197960"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4600,7 +5392,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.070USD"
+		(property "Price" "0.095USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4645,7 +5437,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4654,7 +5446,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "UTC(Unisonic Tech)"
+		(property "Manufacturer" "UTC Unisonic Tech"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4736,6 +5528,78 @@
 			)
 		)
 		(property "Feature" "Overcurrent Protection(OCP);Thermal Protection(TSD);Short-Circuit  Protection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Standby Current" "2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "1.7V@(40mA)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "30V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Supply Rejection Ratio (Psrr)" "80dB@(120Hz)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Noise" "40uV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Over Current Protection, Short Circuit Protection, Thermal shutdown"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4853,7 +5717,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2404031722_Holtek-Semicon-HT7550-1_C16106.pdf"
+		(property "Datasheet" "https://www.holtek.com/documents/10179/116711/HT75xx-1v260.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -4881,7 +5745,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "82024"
+		(property "Stock" "208680"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4890,7 +5754,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.115USD"
+		(property "Price" "0.144USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4935,7 +5799,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5017,6 +5881,51 @@
 			)
 		)
 		(property "Output Polarity" "Positive electrode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Standby Current" "2.5uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "25mV@(1mA)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "30V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C@(Ta)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5134,7 +6043,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2307281528_STMicroelectronics-L78M05ABDT-TR_C58069.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707932654821376"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -5162,7 +6071,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "111038"
+		(property "Stock" "140157"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5171,7 +6080,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.154USD"
+		(property "Price" "0.211USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5216,7 +6125,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5306,7 +6215,7 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+125°C"
+		(property "Operating Temperature" "-40°C~+125°C@(Tj)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5334,6 +6243,51 @@
 			)
 		)
 		(property "Standby Current" "6mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "2V@(350mA)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "35V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Noise" "40uV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Short Circuit Protection, Thermal shutdown"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5451,7 +6405,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121532_Advanced-Monolithic-Systems-AMS1117-5-0_C6187.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756672206577377280"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -5461,7 +6415,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-40°C~+125°C 1 1.3V 15V 1A 5V 60dB Fixed Positive SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+		(property "Description" "-40°C~+125°C 1 1.3V 15V 1A 5V 60dB Fixed Positive Short Circuit Protection、Thermal shutdown SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5479,7 +6433,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "144423"
+		(property "Stock" "70633"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5488,7 +6442,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.227USD"
+		(property "Price" "0.263USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5533,7 +6487,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5623,7 +6577,7 @@
 				(hide yes)
 			)
 		)
-		(property "Power Supply Rejection Ratio (Psrr)" "68dB@(120Hz)"
+		(property "Power Supply Rejection Ratio (Psrr)" "60dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5633,6 +6587,69 @@
 			)
 		)
 		(property "Feature" "Low ESR;Overcurrent Protection(OCP)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Standby Current" "5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "1.3V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "15V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Noise" "0.003%Vout"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Short Circuit Protection, Thermal shutdown"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5768,7 +6785,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--CJ431_C3113.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708596521009152"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -5796,7 +6813,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "626114"
+		(property "Stock" "331024"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5805,7 +6822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.039USD"
+		(property "Price" "0.047USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5850,7 +6867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Voltage References"
+		(property "Category" "Power Management (PMIC),Voltage Reference"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5859,7 +6876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Changjiang Electronics Tech (CJ)"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5931,7 +6948,25 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-25°C~+85°C@(Ta)"
+		(property "Operating Temperature" "-25°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reference Type" "Parallel"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Temperature compensation control"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6109,7 +7144,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UTC-Unisonic-Tech-LM317AG-TN3-R_C75510.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707942071033856"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -6137,7 +7172,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "57575"
+		(property "Stock" "10685"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6146,7 +7181,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.182USD"
+		(property "Price" "0.232USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6191,7 +7226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Power Management ICs,Linear Voltage Regulators (LDO)"
+		(property "Category" "Power Management (PMIC),Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6200,7 +7235,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "UTC(Unisonic Tech)"
+		(property "Manufacturer" "UTC Unisonic Tech"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6282,6 +7317,60 @@
 			)
 		)
 		(property "Feature" "Overcurrent Protection(OCP);Thermal Protection(TSD);Short-Circuit  Protection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Dropout" "5V@(500mA)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "40V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Supply Rejection Ratio (Psrr)" "80dB@(120Hz)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Configuration" "Positive"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Over Current Protection, Short Circuit Protection, Thermal shutdown"
 			(at 0 0 0)
 			(effects
 				(font

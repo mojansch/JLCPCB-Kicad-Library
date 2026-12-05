@@ -32,7 +32,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809171611_onsemi-LM393DR2G_C7955.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709014340796416"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -42,7 +42,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-18V~-1V、1V~18V 0°C~+70°C 1.3us 2 25nA 2V~36V 300ns 36V 400uA 5mV 5nA TTL、CMOS SOIC-8 Comparators ROHS"
+		(property "Description" "-18V~-1V、1V~18V 0°C~+70°C 1.3us 2 25nA 2V~36V 300ns 36V 400uA 5mV 5nA ESD protection TTL、CMOS SOIC-8 Comparators ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -60,7 +60,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "103191"
+		(property "Stock" "212935"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -69,7 +69,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.081USD"
+		(property "Price" "0.080USD"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -114,7 +114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Comparators"
+		(property "Category" "Amplifiers/Comparators,Comparators"
 			(at 0 0 0)
 			(effects
 				(font
@@ -196,6 +196,114 @@
 			)
 		)
 		(property "Input Bias Current (Ib)" "0.25uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "5mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "2V~36V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Response Time (Tr)" "1.3us"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "400uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay Time" "300ns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Mode" "TTL, CMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Maximum Power Supply Range (Vdd-Vss)" "36V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "5nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "25nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "ESD protection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dual Supply" "1V~18V, -18V~-1V"
 			(at 0 0 0)
 			(effects
 				(font
@@ -401,7 +509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811012110_onsemi-LM2904DR2G_C18229.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8552139448113782784"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -411,7 +519,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-16V~16V -40°C~+105°C 1.5mA 10pA/°C 2 2mV 32V 3V~32V 40mA 45nA 50nA 70dB 7uV/°C SOIC-8 Operational Amplifier ROHS"
+		(property "Description" "-16V~16V -40°C~+105°C 1.5mA 2 2mV 3V~32V 40mA 45nA 50nA 70dB 7uV/°C Built-in compensation、ESD protection SOIC-8 Operational Amplifier ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -429,7 +537,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "247235"
+		(property "Stock" "583258"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -438,7 +546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.084USD"
+		(property "Price" "0.080USD"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -483,7 +591,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Operational Amplifier"
+		(property "Category" "Amplifiers/Comparators,Operational Amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -555,7 +663,97 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+85°C"
+		(property "Operating Temperature" "-40°C~+105°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "2mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "3V~32V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "1.5mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "7uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "50nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "45nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Built-in compensation, ESD protection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dual Supply" "-16V~16V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "70dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -783,7 +981,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809051220_STMicroelectronics-LM324DT_C71035.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8552936467518545920"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -793,7 +991,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-15V~-1.5V、1.5V~15V 0°C~+70°C 1.2mA 1.3MHz 200pA/°C 20V/us 20nA 300nA 30V 30uV/°C 3V~30V 4 40nV/√Hz@1kHz 5mV 70mA 80dB SOIC-14 Operational Amplifier ROHS"
+		(property "Description" "-15V~-1.5V、1.5V~15V 0°C~+70°C 1.2mA 1.3MHz 20nA 300nA 30uV/°C 3V~30V 4 400V/ms 40nV/√Hz@1kHz 5mV 70mA 80dB Built-in compensation SOIC-14 Operational Amplifier ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -811,7 +1009,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "143769"
+		(property "Stock" "129724"
 			(at 0 0 0)
 			(effects
 				(font
@@ -820,7 +1018,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.174USD"
+		(property "Price" "0.191USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -865,7 +1063,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Operational Amplifier"
+		(property "Category" "Amplifiers/Comparators,Operational Amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -910,7 +1108,7 @@
 				(hide yes)
 			)
 		)
-		(property "Output Current" "40mA"
+		(property "Output Current" "70mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -938,6 +1136,123 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "5mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Slew Rate" "400V/ms"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "3V~30V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "1.2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Voltage Noise Density" "40nV/√Hz@1kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "30uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "20nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "300nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Gain Bandwidth Product" "1.3MHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Built-in compensation"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dual Supply" "-15V~-1.5V, 1.5V~15V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "80dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1318,7 +1633,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_onsemi-LM358DR2G_C7950.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708932862107648"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1328,7 +1643,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-16V~16V 0°C~+70°C 10pA/°C 10uV/°C 150nA 2 32V 3V~32V 40mA 5nA 700uA 70dB 7mV SOIC-8 Operational Amplifier ROHS"
+		(property "Description" "-16V~16V 0°C~+70°C 2 3V~32V 40mA 45nA 5nA 700uA 70dB 7mV 7uV/°C Built-in compensation、ESD protection SOIC-8 Operational Amplifier ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1346,7 +1661,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "194410"
+		(property "Stock" "716041"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -1355,7 +1670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.071USD"
+		(property "Price" "0.069USD"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -1400,7 +1715,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Operational Amplifier"
+		(property "Category" "Amplifiers/Comparators,Operational Amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1473,6 +1788,96 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "7mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "3V~32V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "700uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "7uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "5nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "45nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Built-in compensation, ESD protection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dual Supply" "-16V~16V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "70dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1700,7 +2105,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809151123_Texas-Instruments-LMV321IDBVR_C7972.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/lmv321"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1710,7 +2115,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-40°C~+125°C 1 11nA 170uA 1MHz 1V/us 2.7V~5.5V 46nV/√Hz@1kHz 5.5V 5mA 5nA 63dB 7mV 9uV/°C Rail-to-Rail Output SOT-23-5 Operational Amplifier ROHS"
+		(property "Description" "-40°C~+125°C 1 11nA 170uA 1MHz 1V/us 2.7V~5.5V 46nV/√Hz@1kHz 5mA 5nA 63dB 7mV 9uV/°C Rail-to-rail output SOT-23-5 Operational Amplifier ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1728,7 +2133,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "43070"
+		(property "Stock" "208470"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1737,7 +2142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.095USD"
+		(property "Price" "0.133USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1782,7 +2187,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Operational Amplifier"
+		(property "Category" "Amplifiers/Comparators,Operational Amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1827,7 +2232,7 @@
 				(hide yes)
 			)
 		)
-		(property "Output Current" "160mA"
+		(property "Output Current" "5mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1854,7 +2259,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rail To Rail" "轨到轨"
+		(property "Rail To Rail" "Rail-to-rail output"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1864,6 +2269,105 @@
 			)
 		)
 		(property "Operating Temperature" "-40°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "7mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Slew Rate" "1V/us"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "2.7V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "170uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Voltage Noise Density" "46nV/√Hz@1kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "9uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "5nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "11nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Gain Bandwidth Product" "1MHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "63dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2042,7 +2546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Microchip-Tech-MCP6002T-I-SN_C7377.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8552528238330068992"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2052,7 +2556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-40°C~+125°C 1.8V~6V 100uA 1MHz 1pA 1pA 2 23mA 28nV/√Hz@1kHz 2uV/°C 4.5mV 600V/ms 76dB 7V Rail-to-Rail Input, Rail-to-Rail Output SOIC-8 Operational Amplifier ROHS"
+		(property "Description" "-40°C~+125°C 1.8V~6V 100uA 1MHz 1pA 1pA 2 23mA 28nV/√Hz@1kHz 2uV/°C 4.5mV 600V/ms 76dB Rail-to-Rail Input, Rail-to-Rail Output SOIC-8 Operational Amplifier ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2070,7 +2574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "84425"
+		(property "Stock" "36043"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -2079,7 +2583,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.257USD"
+		(property "Price" "0.318USD"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -2124,7 +2628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Operational Amplifier"
+		(property "Category" "Amplifiers/Comparators,Operational Amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2205,7 +2709,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rail To Rail" "轨到轨"
+		(property "Rail To Rail" "Rail-to-Rail Input, Rail-to-Rail Output"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2214,7 +2718,106 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "-40°C~+85°C"
+		(property "Operating Temperature" "-40°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "4.5mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Slew Rate" "600V/ms"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "1.8V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "100uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Voltage Noise Density" "28nV/√Hz@1kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "2uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "1pA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "1pA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Gain Bandwidth Product" "1MHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "76dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2420,7 +3023,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf"
+		(property "Datasheet" "http://www.ti.com/cn/lit/gpn/ne5532"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2430,7 +3033,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-15V~15V 0°C~+70°C 100dB 10MHz 10nA 16mA 1uA 2 30V 38mA 500uV 5nV/√Hz@1kHz 5uV/°C 9V/us SOIC-8 Operational Amplifier ROHS"
+		(property "Description" "-15V~15V 0°C~+70°C 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/°C 9V/us Built-in compensation SOIC-8 Operational Amplifier ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2448,7 +3051,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "94616"
+		(property "Stock" "285263"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2457,7 +3060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.108USD"
+		(property "Price" "0.122USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2502,7 +3105,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Operational Amplifier"
+		(property "Category" "Amplifiers/Comparators,Operational Amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2575,6 +3178,114 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "500uV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Slew Rate" "9V/us"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "16mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Voltage Noise Density" "5nV/√Hz@1kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "5uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "10nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "1uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Gain Bandwidth Product" "10MHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Built-in compensation"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dual Supply" "-15V~15V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "100dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2819,7 +3530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810280907_Texas-Instruments-OP07CDR_C7433.pdf"
+		(property "Datasheet" "https://www.ti.com.cn/cn/lit/ds/symlink/op07.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2829,7 +3540,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-18V~-3V、3V~18V 0.3V/us 0°C~+70°C 1 1.8nA 10.5nV/√Hz@10Hz 120dB 12pA/°C 400kHz 500nV/°C 60uV 800pA Built-in compensation SOIC-8 Precision Op Amps ROHS"
+		(property "Description" "-18V~-3V、3V~18V 0.3V/us 0°C~+70°C 1 1.8nA 10.5nV/√Hz@10Hz 120dB 400kHz 500nV/°C 60uV 800pA Built-in compensation SOIC-8 Precision Op Amps ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2847,7 +3558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "80117"
+		(property "Stock" "232461"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2856,7 +3567,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.150USD"
+		(property "Price" "0.142USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2901,7 +3612,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,Precision OpAmps"
+		(property "Category" "Amplifiers/Comparators,Precision Op Amps"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2947,6 +3658,105 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "60uV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Slew Rate" "0.3V/us"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Voltage Noise Density" "10.5nV/√Hz@10Hz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "500nV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "800pA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "1.8nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Gain Bandwidth Product" "400kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Built-in compensation"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dual Supply" "-18V~-3V, 3V~18V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "120dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3251,7 +4061,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809051915_STMicroelectronics-TL072CDT_C6961.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8567021770914742272"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3261,7 +4071,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0°C~+70°C 1.4mA 10uV/°C 15nV/√Hz@1kHz 16V/us 2 20pA 36V 3mV 40mA 4MHz 5pA 6V~36V 86dB SO-8 FET Input Amplifiers ROHS"
+		(property "Description" "0°C~+70°C 1.4mA 10uV/°C 15nV/√Hz@1kHz 16V/us 2 20pA 3mV 40mA 4MHz 5pA 6V~36V 86dB Short-Circuit Protection、Built-in compensation、Latch-up suppression SO-8 FET Input Amplifiers ROHS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3279,7 +4089,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "395181"
+		(property "Stock" "64077"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -3288,7 +4098,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.167USD"
+		(property "Price" "0.176USD"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -3333,7 +4143,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Amplifiers,FET InputAmplifiers"
+		(property "Category" "Amplifiers/Comparators,FET Input Amplifiers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3406,6 +4216,123 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Vos - Input Offset Voltage" "3mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Slew Rate" "16V/us"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Single Supply" "6V~36V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current(Iq)" "1.4mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Current" "40mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Noise Density(En)" "15nV/√Hz@1kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Voltage Drift(Vos Tc)" "10uV/°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Offset Current(Ios)" "5pA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ib - Input Bias Current" "20pA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Gain Bandwidth Product" "4MHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Short-Circuit Protection, Built-in compensation, Latch-up suppression"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Common Mode Rejection Ratio(Cmrr)" "86dB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3633,7 +4560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-CD4052BM96_C6521.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/cd4053b"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3661,7 +4588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "109283"
+		(property "Stock" "100622"
 			(at 11.43 1.27 0)
 			(effects
 				(font
@@ -3670,7 +4597,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.268USD"
+		(property "Price" "0.308USD"
 			(at 11.43 1.27 0)
 			(effects
 				(font
@@ -3715,7 +4642,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,Analog Switches / Multiplexers"
+		(property "Category" "Interface,Analog Switches, Multiplexers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3751,7 +4678,7 @@
 				(hide yes)
 			)
 		)
-		(property "Switch Circuit" "Single Pole Four Throw (SP4T)"
+		(property "Switch Circuit" "4:1"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3770,6 +4697,69 @@
 			)
 		)
 		(property "Number Of Channels" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3V~20V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ron" "125Ω"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay (Tpd)" "320ns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-55°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Bidirectional analog channel, Glitch-free switching"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Con" "18pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Bandwidth" "25MHz"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4130,7 +5120,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809261612_Texas-Instruments-CD4051BM96_C21379.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/cd4051b.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -4158,7 +5148,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "42523"
+		(property "Stock" "122728"
 			(at 6.35 1.27 0)
 			(effects
 				(font
@@ -4167,7 +5157,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.208USD"
+		(property "Price" "0.287USD"
 			(at 6.35 1.27 0)
 			(effects
 				(font
@@ -4212,7 +5202,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Interface ICs,Analog Switches / Multiplexers"
+		(property "Category" "Interface,Analog Switches, Multiplexers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4258,6 +5248,96 @@
 			)
 		)
 		(property "Number Of Channels" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "3V~20V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Turn-On Time" "720ns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Turn-Off Time" "450ns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Switch Circuit" "8:1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ron" "125Ω"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay (Tpd)" "60ns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-55°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Bidirectional analog channel, Level shifting, Glitch-free switching"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Con" "30pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Bandwidth" "20MHz"
 			(at 0 0 0)
 			(effects
 				(font

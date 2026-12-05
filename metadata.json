@@ -14,7 +14,7 @@
     },
     "license": "MIT",
     "resources": {
-        "homepage": "https://github.com/CDFER/JLCPCB-Kicad-Library"
+        "homepage": "https://github.com/mojansch/JLCPCB-Kicad-Library"
     },
     "tags": [
         "footprints",
@@ -22,7 +22,7 @@
     ],
     "versions": [
         {
-            "version": "2026.08.08",
+            "version": "2026.12.05",
             "status": "stable",
             "kicad_version": "8.0"
         }

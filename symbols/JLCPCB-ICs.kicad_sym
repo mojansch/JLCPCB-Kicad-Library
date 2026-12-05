@@ -32,7 +32,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC08D-653_C5593.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709911863132161"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -60,7 +60,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "51050"
+		(property "Stock" "55278"
 			(at 0 0 0)
 			(effects
 				(font
@@ -69,7 +69,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.222USD"
+		(property "Price" "0.150USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -114,7 +114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Gates"
+		(property "Category" "Logic,Logic Gates"
 			(at 0 0 0)
 			(effects
 				(font
@@ -231,7 +231,124 @@
 				(hide yes)
 			)
 		)
-		(property "Series" "74HC"
+		(property "Series" "74HC Series"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "2uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay" "27ns@4.5V,50pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Logic Level - Low" "100mV, 400mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Logic Level - High" "1.9V, 3.7V, 5.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Gates" "4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Logic Type" "AND Gate"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Inputs Per Gates" "2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Type" "StandardCMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Logic Level - Low" "500mV~1.8V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Logic Level - High" "1.5V~4.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output Low(Iol)" "5.2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output High(Ioh)" "5.2mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -567,7 +684,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC04D-653_C5590.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708666511360000"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -595,7 +712,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "91148"
+		(property "Stock" "30108"
 			(at 0 0 0)
 			(effects
 				(font
@@ -604,7 +721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.172USD"
+		(property "Price" "0.154USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -649,7 +766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Inverters"
+		(property "Category" "Logic,Inverters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -758,6 +875,105 @@
 			)
 		)
 		(property "Supply Voltage(Single)" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Type" "Push-pull"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current(Iq)" "2uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay" "14ns@6V,50pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Logic Level - Low" "100mV, 400mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Logic Level - High" "3.7V, 1.9V, 5.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Type" "StandardCMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Logic Level -Low" "500mV~1.8V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Logic Level - High" "1.5V~4.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output Low(Iol)" "5.2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output High(Ioh)" "5.2mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1071,7 +1287,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC14D-653_C5605.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708675566587904"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1099,7 +1315,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "168705"
+		(property "Stock" "132292"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1108,7 +1324,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.224USD"
+		(property "Price" "0.107USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1153,7 +1369,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Inverters"
+		(property "Category" "Logic,Inverters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1262,6 +1478,114 @@
 			)
 		)
 		(property "Supply Voltage(Single)" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Type" "Push-pull"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current(Iq)" "2uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay" "21ns@6V,50pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Logic Level - Low" "100mV, 260mV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Logic Level - High" "3.98V, 5.48V, 1.9V, 4.4V, 5.9V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Type" "Schmitt trigger"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Logic Level -Low" "300mV~1.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Logic Level - High" "1.5V~4.2V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Noise suppression function"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output Low(Iol)" "5.2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output High(Ioh)" "5.2mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1597,7 +1921,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC245D-653_C5625.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708648597213184"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1625,7 +1949,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "9447"
+		(property "Stock" "51602"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1634,7 +1958,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.341USD"
+		(property "Price" "0.254USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1679,7 +2003,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Receivers & Transceivers"
+		(property "Category" "Logic,Buffers, Drivers, Receivers, Transceivers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1698,6 +2022,114 @@
 			)
 		)
 		(property "Part" "74HC245D,653"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Type" "Tri-State"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current" "160uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay" "9ns@4.5V,50pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+125°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Elements" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Bits Per Element" "8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Logic Family" "74HC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Output enable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output Low(Iol)" "7.8mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output High(Ioh)" "7.8mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Channel Type" "Bidirectional"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2119,7 +2551,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192324_Texas-Instruments-SN74LVC4245APWR_C7859.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/sn74lvc4245a"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -2147,7 +2579,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "9904"
+		(property "Stock" "112801"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2156,7 +2588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.410USD"
+		(property "Price" "0.539USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2201,7 +2633,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Receivers & Transceivers"
+		(property "Category" "Logic,Translators, Level Shifters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2220,6 +2652,87 @@
 			)
 		)
 		(property "Part" "SN74LVC4245APWR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply(Vccb)" "2.7V~3.6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply(Vcca)" "4.5V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Translator Type" "Level translator"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Type" "Tri-State"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Elements" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Circuits" "8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Output enable high-impedance"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Channel Type" "Bidirectional"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2743,7 +3256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "111809"
+		(property "Stock" "41037"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2752,7 +3265,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.587USD"
+		(property "Price" "0.625USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2797,7 +3310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Clock and Timing,Real-time Clocks (RTC)"
+		(property "Category" "Clock/Timing,Real Time Clocks"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2806,7 +3319,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "NXP Semicon"
+		(property "Manufacturer" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -2843,6 +3356,60 @@
 			)
 		)
 		(property "Operating Temperature" "-40°C~+85°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Crystal Oscillator" "External"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "1V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current(Iq)" "0.25uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Battery low voltage detection, Programmable clock output, Alarm function, Countdown timer"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Supply" "800uA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Alarm Output" "Yes"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3050,7 +3617,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Analog-Devices-Inc--Maxim-Integrated-DS1302Z-T-R_C8959.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708767669719040"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3078,7 +3645,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "7528"
+		(property "Stock" "20965"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3087,7 +3654,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.987USD"
+		(property "Price" "1.159USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3132,7 +3699,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Clock and Timing,Real-time Clocks (RTC)"
+		(property "Category" "Clock/Timing,Real Time Clocks"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3141,7 +3708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Maxim Integrated"
+		(property "Manufacturer" "Analog Devices Inc Maxim Integrated"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3178,6 +3745,51 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Crystal Oscillator" "External"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~5.5V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Quiescent Current(Iq)" "1nA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Backup power management and battery charging, InsideSRAM/NVRAM, Sleep/Wake control"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Supply" "300nA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3383,7 +3995,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC595D-118_C5947.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708624672903168"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3411,7 +4023,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "229817"
+		(property "Stock" "283069"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3420,7 +4032,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.254USD"
+		(property "Price" "0.141USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3465,7 +4077,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Registers"
+		(property "Category" "Logic,Shift Registers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3519,7 +4131,7 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "40°C~+125°C"
+		(property "Operating Temperature" "-40°C~+125°C"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3528,7 +4140,7 @@
 				(hide yes)
 			)
 		)
-		(property "Function" "串行至并行或串行"
+		(property "Function" "Serial-to-Serial or Parallel"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3538,6 +4150,96 @@
 			)
 		)
 		(property "Series" "74HC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Resolution" "8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay" "19ns@4.5V,50pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pd - Power Dissipation" "500mW"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Elements" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Type" "StandardCMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Asynchronous clear function, Output enable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output Low(Iol)" "35mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output High(Ioh)" "35mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Clock Frequency" "100MHz"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3887,7 +4589,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC165D-653_C5613.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579708633363365888"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -3915,7 +4617,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "107314"
+		(property "Stock" "249930"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3924,7 +4626,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.232USD"
+		(property "Price" "0.138USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3969,7 +4671,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Logic ICs,Registers"
+		(property "Category" "Logic,Shift Registers"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4005,7 +4707,7 @@
 				(hide yes)
 			)
 		)
-		(property "Output Type" "Supplementarytype"
+		(property "Output Type" "Complementary"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4023,7 +4725,7 @@
 				(hide yes)
 			)
 		)
-		(property "Function" "ParallelorSerialtoSerial"
+		(property "Function" "Parallel or Serial to Serial"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4032,7 +4734,7 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Temperature" "40°C~+125°C"
+		(property "Operating Temperature" "-40°C~+125°C"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4042,6 +4744,105 @@
 			)
 		)
 		(property "Series" "74HC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "2V~6V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Resolution" "8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Propagation Delay" "28ns@6V,50pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pd - Power Dissipation" "500mW"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Current" "25mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Elements" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Input Type" "StandardCMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Asynchronous parallel load function"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output Low(Iol)" "25mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Output High(Ioh)" "25mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Clock Frequency" "35MHz"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4391,7 +5192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811012330_Texas-Instruments-NE555DR_C7593.pdf"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/sa555"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -4419,7 +5220,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "156415"
+		(property "Stock" "203811"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4428,7 +5229,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.156USD"
+		(property "Price" "0.134USD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4473,7 +5274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Category" "Clock and Timing,Timers / Clock Oscillators"
+		(property "Category" "Clock/Timing,Timers / Counters"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4518,7 +5319,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supply Current" "10mA"
+		(property "Supply Current" "2mA"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4528,6 +5329,42 @@
 			)
 		)
 		(property "Operating Temperature" "0°C~+70°C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage - Supply" "4.5V~16V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Timer Number" "1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Current" "200mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Features" "Adjustable duty cycle oscillation, Reset function"
 			(at 0 0 0)
 			(effects
 				(font
