@@ -587,7 +587,7 @@
 				(hide yes)
 			)
 		)
-		(property "Attrition Qty" "5"
+		(property "Attrition Qty" "8"
 			(at 0 0 0)
 			(effects
 				(font
