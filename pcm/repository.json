@@ -9,9 +9,9 @@
     },
     "packages": {
         "url": "https://raw.githubusercontent.com/mojansch/JLCPCB-Kicad-Library/main/pcm/packages.json",
-        "sha256": "f9f467b04dc5d836dd4d9c7a442db0498d1d63f1ceeb6ecc8e5885ebb5874ea4",
-        "update_timestamp": 1797868700,
-        "update_time_utc": "2026-12-21 15:58:20"
+        "sha256": "dad27cae02d606a6b631837257f1c4a232645eba820f203f162018459bf9c7ae",
+        "update_timestamp": 1797949789,
+        "update_time_utc": "2026-12-22 14:29:49"
     },
     "resources": {
         "url": "https://raw.githubusercontent.com/mojansch/JLCPCB-Kicad-Library/main/pcm/resources.zip",
